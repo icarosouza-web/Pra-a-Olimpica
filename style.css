@@ -1,0 +1,40 @@
+body {
+  background: rgb(7, 5, 1);
+  color: rgb(247, 247, 247);
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  color: rgb(250, 242, 242);
+}
+
+button {
+  background: yellow;
+  color: black;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+
+}
+img {
+  width: 200px;
+  border-radius: 100px;
+  margin-top: 20px;
+}
+.caixa {
+  background: white;
+  color: rgb(12, 12, 12);
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 20px;
+}
+a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  color: rgb(255, 0, 0);
+  font-weight: bold;
+}
